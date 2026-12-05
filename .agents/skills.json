@@ -1,0 +1,28 @@
+{
+  "entries": [
+    {
+      "path": "C:/Users/chara/antigravity-vault/security"
+    },
+    {
+      "path": "C:/Users/chara/antigravity-vault/architecture",
+      "exclude": ["graphify"]
+    },
+    {
+      "path": "C:/Users/chara/antigravity-vault/ui-design",
+      "exclude": ["taste-skill"]
+    },
+    {
+      "path": "C:/Users/chara/antigravity-vault/motion",
+      "exclude": [
+        "gsap-core",
+        "gsap-frameworks",
+        "gsap-performance",
+        "gsap-plugins",
+        "gsap-react",
+        "gsap-scrolltrigger",
+        "gsap-timeline",
+        "gsap-utils"
+      ]
+    }
+  ]
+}
